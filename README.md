@@ -1,11 +1,13 @@
 ## Hi there 👋 I am Aditya Bhadre
-
 ---
-🎓 Final-year Information Technology Engineering student at Sinhgad Academy of Engineering, Pune.  
-💡 Passionate about *Web Development, Java Development, Artificial Intelligence, and Problem Solving*.  
-🌱 Currently learning *Spring Boot, MERN stack, WordPress Development, and AI/ML concepts*.  
-💻 Worked on projects like *Digital Payment Wallet (PAYTM Clone) and Personal Blog System*.  
-📌 Interested in *Backend Development (Spring Boot, Node.js), WordPress Development, and AI applications*.
+
+## 👨‍💻 About Me
+---
+- 🎓 Final-year Information Technology Engineering student at Sinhgad Academy of Engineering, Pune.  
+- 💡 Passionate about *Web Development, Java Development, Artificial Intelligence, and Problem Solving*.  
+- 🌱 Currently learning *Spring Boot, MERN stack, WordPress Development, and AI/ML concepts*.  
+- 💻 Worked on projects like *Digital Payment Wallet (PAYTM Clone) and Personal Blog System*.  
+- 📌 Interested in *Backend Development (Spring Boot, Node.js), WordPress Development, and AI applications*.
 ---
 
 ## 🛠️ Skills & Tools
